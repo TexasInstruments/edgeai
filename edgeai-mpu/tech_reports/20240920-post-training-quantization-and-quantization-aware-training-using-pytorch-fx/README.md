@@ -180,20 +180,20 @@ The module has been tested with pytorch 2.4.0 and we would recommend using the v
 Install the package for usage
 
 ```
-pip3 install "git+https://github.com/TexasInstruments/edgeai-modeloptimization.git#subdirectory=torchmodelopt"
+pip3 install "git+https://github.com/TexasInstruments/edgeai-modeloptimizer.git#subdirectory=torchmodelopt"
 ```
 
 #### Source Installation
 Install this repository as a local editable Python package (for development)
 
 ```
-cd edgeai-modeloptimization/torchmodelopt
+cd edgeai-modeloptimizer/torchmodelopt
 ./setup.sh
 ```
 
 ### Quantization Configurations
 
-The quantization toolkit provides the options for using different qconfigs. The user can also define their own qconfig similar to the ones defined below in the [qconfig file](../../../edgeai-modeloptimization/torchmodelopt/edgeai_torchmodelopt/xmodelopt/quantization/v2/qconfig_types.py). 
+The quantization toolkit provides the options for using different qconfigs. The user can also define their own qconfig similar to the ones defined below in the [qconfig file](../../../edgeai-modeloptimizer/torchmodelopt/edgeai_torchmodelopt/xmodelopt/quantization/v2/qconfig_types.py). 
 
 | QConfig | Explanation | 
 | :---:| :--- | 

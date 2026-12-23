@@ -34,8 +34,8 @@ The figure below provides a high level summary of the relevant tools:<br>![Edge 
 
 | Category                                                | Tool/Link       | Purpose           | IS NOT    |
 |---------------------------------------------------------|-----------------|-------------------|-----------|
-| **Model training, compilation/benchmark & associated tools** | [edgeai-tensorlab](https://github.com/TexasInstruments/edgeai-tensorlab)   | Provide model training software, collection of pretrained models with documentation and compilation/benchmark scripts. <br>Includes edgeai-modelzoo, edgeai-benchmark, edgeai-modeloptimization, edgeai-modelmaker, edgeai-torchvision, and model-training repo forks like edgeai-mmdetection.      |  |
-| **PyTorch Model Optimization** | [edgeai-modeloptimization](https://github.com/TexasInstruments/edgeai-modeloptimization)   | Tools and utilities to help the development of embedded friendly Neural Network Models in Pytorch.      |  |
+| **Model training, compilation/benchmark & associated tools** | [edgeai-tensorlab](https://github.com/TexasInstruments/edgeai-tensorlab)   | Provide model training software, collection of pretrained models with documentation and compilation/benchmark scripts. <br>Includes edgeai-modelzoo, edgeai-benchmark, edgeai-modeloptimizer, edgeai-modelmaker, edgeai-torchvision, and model-training repo forks like edgeai-mmdetection.      |  |
+| **PyTorch Model Optimization** | [edgeai-modeloptimizer](https://github.com/TexasInstruments/edgeai-modeloptimizer)   | Tools and utilities to help the development of embedded friendly Neural Network Models in Pytorch.      |  |
 
 <hr> 
 
@@ -61,7 +61,7 @@ The figure below provides a high level summary of the relevant tools:<br>![Edge 
 Bring your own model (BYOM) workflow:<br>![BYOM workflow](assets/workflow_bring_your_own_model.svg ':size=800')
 
 Train your own model (TYOM) workflow:<br>![TYOM workflow](assets/workflow_train_your_own_model.svg ':size=800')
-* PyTorch is used within edgeai-modeloptimization. Other training frameworks may be used without our optimization and QAT tools, but models must export to ONNX or TFLITE format. 
+* PyTorch is used within edgeai-modeloptimizer. Other training frameworks may be used without our optimization and QAT tools, but models must export to ONNX or TFLITE format. 
 
 Bring your own data (BYOD) workflow:<br>![BYOD workflow](assets/workflow_bring_your_own_data.svg ':size=800')
 

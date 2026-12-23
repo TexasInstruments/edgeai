@@ -93,12 +93,12 @@ Collection of new and legacy pretrained, benchmarked models, including TI-traine
 <tr>
 <td align="center" width="15%">
 
-[![edgeai-modeloptimization](../assets/icons/new/quantization-icon.svg ':size=96')](https://github.com/TexasInstruments/edgeai-modeloptimization)
+[![edgeai-modeloptimizer](../assets/icons/new/quantization-icon.svg ':size=96')](https://github.com/TexasInstruments/edgeai-modeloptimizer)
 
 </td>
 <td>
 
-[PyTorch model optimization & quantization](https://github.com/TexasInstruments/edgeai-modeloptimization)- Model optimization - quantization, sparsity, distillation.
+[PyTorch model optimization & quantization](https://github.com/TexasInstruments/edgeai-modeloptimizer)- Model optimization - quantization, sparsity, distillation.
 
 Tools and utilities for developing embedded-friendly Neural Network models.
 
